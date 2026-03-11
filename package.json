@@ -1,0 +1,21 @@
+{
+  "name": "pinchtab-agent",
+  "version": "1.0.0",
+  "description": "PinchTab browser automation for AI agents — MCP server + OpenClaw skill. No Docker, no Playwright, no Puppeteer.",
+  "main": "mcp-server.js",
+  "bin": {
+    "pinchtab-agent": "mcp-server.js"
+  },
+  "scripts": {
+    "start": "node mcp-server.js",
+    "serve": "pinchtab serve --port 9867"
+  },
+  "dependencies": {
+    "pinchtab": "^0.7.8"
+  },
+  "keywords": ["pinchtab", "browser-automation", "mcp", "ai-agents", "openclaw", "claude-code", "cursor"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
